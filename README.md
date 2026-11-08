@@ -1,6 +1,9 @@
-# Incinerator Sentinel
-
-Zero-trust guardian for critical services.
+<div style="text-align: center; font-size: 40px; font-family: sans-serif;" align="center">
+  <h1>Incinerator Sentinel</h1>
+  <p>Zero-trust guardian for critical services</p>
+  <h2>Mascot</h2>
+  <img src="assets/mascot/guardaceniza.svg" alt="Mascota del proyecto" width="200">
+</div>
 
 ## Estado
 
